@@ -405,7 +405,7 @@ body:has(.overlay) .page{display:none!important}
 </div>
 </script>
 <script src="config.js"></script>
-<script src="data.js"></script>
+<script src="data.js?v=74b8ac7cbe08"></script>
 <script>
 (function(){
 var root=document.getElementById('app'),comp=null,pending=false;
@@ -944,6 +944,7 @@ window.__boot=function(){window.__start(Component);};
 <script>
 (function(){
 var K='gkb7-auth';
+if(!window.NAV_ENC){document.getElementById('ge').textContent='Файл данных не загрузился. Обновите страницу с Shift (жёсткая перезагрузка).';}
 var f=document.getElementById('gateform'),gl=document.getElementById('gl'),gp=document.getElementById('gp'),gb=document.getElementById('gb'),ge=document.getElementById('ge');
 function b64(s){var r=atob(s),a=new Uint8Array(r.length);for(var i=0;i<r.length;i++)a[i]=r.charCodeAt(i);return a;}
 function unlock(login,pass){
